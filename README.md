@@ -80,12 +80,6 @@ npm install
 
 ---
 
-## 3️⃣ Start Development Server
-```bash
-npm run dev
-```
-
----
 # 🎯 Game Rules
 🎮 Two players take turns  
 ❌ Player 1 uses X  
