@@ -26,8 +26,7 @@
 
 # 🛠️ Technologies Used
 <div align="center">
-| Technology | Usage |
-|---|---|
+| Technology Usage |-->
 | ⚛️ React.js | Frontend Framework |
 | 🎨 CSS3 | Styling & Animations |
 | 💡 JavaScript ES6 | Logic |
